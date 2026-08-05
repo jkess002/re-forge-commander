@@ -97,6 +97,8 @@ __pycache__
 
 # Ignore Claude configuration
 .claude
+# Generated plans, specs and session notes
+docs/plans
 # EDHREC commander matrix tool intermediates
 forge-gui/tools/build
 forge-gui-ios/robovm.properties
